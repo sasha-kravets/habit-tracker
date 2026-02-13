@@ -1,0 +1,10 @@
+POST http://localhost:3001/api/habits
+Content-Type: application/json
+
+{
+  "name": "Learn Spanish",
+  "description": "Complete one of Spanish lesson on language learning app.",
+  "frequency": "daily",
+  "active": false,
+  "createdAt": "2026-01-30T12:35:51.403Z"
+}
